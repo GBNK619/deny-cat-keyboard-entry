@@ -48,3 +48,5 @@ PNG is written by a hand-rolled encoder (CRC32 table + `deflateSync`),
 flat colours keep the file far below the 1 MiB limit, and output goes to
 `MAKEFUN_OUTPUT_DIR` or `/output`. Everything is deterministic: the only
 pseudo-randomness is a seeded generator for the dust stars.
+
+Validation: two runs from a foreign working directory produced byte-identical 1024x1024 PNG output (70,032 bytes).
